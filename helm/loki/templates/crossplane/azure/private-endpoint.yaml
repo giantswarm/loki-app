@@ -23,7 +23,7 @@ spec:
   forProvider:
     location: {{ .Values.crossplane.region }}
     resourceGroupName: {{ .Values.crossplane.azure.resourceGroup }}
-    subnetId: {{ printf "/subscriptions/%s/resourceGroups/%s/providers/Microsoft.Network/virtualNetworks/%s-vnet/subnets/node-subnet" (include "loki.crossplane.azure.subscriptionId" .) .Values.crossplane.azure.resourceGroup .Values.crossplane.azure.resourceGroup }}
+    subnetId: {{ .Values.crossplane.azure.subnetId | default (printf "/subscriptions/%s/resourceGroups/%s/providers/Microsoft.Network/virtualNetworks/%s-vnet/subnets/node-subnet" (include "loki.crossplane.azure.subscriptionId" .) .Values.crossplane.azure.resourceGroup .Values.crossplane.azure.resourceGroup) }}
     privateDnsZoneGroup:
       - name: default
         privateDnsZoneIdsRefs:

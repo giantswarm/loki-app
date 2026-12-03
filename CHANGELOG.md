@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add `crossplane.azure.subnetId` to create the Azure storage private endpoint in a custom subnet, for clusters that don't use the default `<resourceGroup>-vnet/subnets/node-subnet`.
+
 ## [0.50.3] - 2026-11-24
 
 ### Changed
