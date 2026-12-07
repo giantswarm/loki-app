@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.51.0] - 2026-12-07
+
 ### Added
 
 - Add `crossplane.azure.subnetId` to create the Azure storage private endpoint in a custom subnet.
@@ -961,7 +963,8 @@ Notes:
 
 - Initial release of the App.
 
-[Unreleased]: https://github.com/giantswarm/loki-app/compare/v0.50.3...HEAD
+[Unreleased]: https://github.com/giantswarm/loki-app/compare/v0.51.0...HEAD
+[0.51.0]: https://github.com/giantswarm/loki-app/compare/v0.50.3...v0.51.0
 [0.50.3]: https://github.com/giantswarm/loki-app/compare/v0.50.2...v0.50.3
 [0.50.2]: https://github.com/giantswarm/loki-app/compare/v0.50.1...v0.50.2
 [0.50.1]: https://github.com/giantswarm/loki-app/compare/v0.50.0...v0.50.1
