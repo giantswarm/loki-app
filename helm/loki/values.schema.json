@@ -43,6 +43,9 @@
                 "azure": {
                     "type": "object",
                     "properties": {
+                        "subnetId": {
+                            "type": "string"
+                        },
                         "container": {
                             "type": "object",
                             "properties": {
